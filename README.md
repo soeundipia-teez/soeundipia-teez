@@ -18,7 +18,7 @@
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks I'm studying and interested in... </h2> <br> 
     <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,react,ts,js,git,docker" />
+    <img src="https://skillicons.dev/icons?i=python,java,react,ts,js,git,docker" />
   </a>
 </p>
     
